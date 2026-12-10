@@ -243,3 +243,17 @@
   .results h2 { font-size: 1.7em; }
 }
 @media (prefers-reduced-motion: reduce) { .results * { transition: none !important; } }
+
+/* Results of "Historical Biodiversity Patterns": key numbers and three ways into then-and-now/ */
+.results.biodiversity { background: #F7F7F7; }
+.results.biodiversity .wrap { gap: 2.4em; }
+.results .tn-figures { display: flex; flex-wrap: wrap; gap: 1.2em 3.5em; }
+.results .tn-figures div { display: flex; flex-direction: column-reverse; }
+.results .tn-figures dd { font-size: 2.6em; line-height: 1.2; font-weight: 700; color: #000; }
+.results .tn-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.results .tn-card { display: flex; flex-direction: column; gap: 6px; background: #fff; border-radius: 1em; overflow: hidden; padding-bottom: 1.3em; text-decoration: none; font-weight: 300; }
+.results .tn-card img { height: 220px; object-fit: cover; object-position: top; margin-bottom: 8px; }
+.results .tn-card span { padding: 0 20px; }
+.results .tn-card .tn-title { font-size: 1.15em; font-weight: 700; color: #000; }
+.results .tn-card:hover .tn-title { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+.results .tn-card img.tn-map { object-fit: contain; object-position: center; padding: 14px; background: #ecede7; }
