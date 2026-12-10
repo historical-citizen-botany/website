@@ -1,0 +1,83 @@
+{
+ "dunes": {
+  "img": "art/dunes.jpg",
+  "title": "Landschap met zandweg",
+  "artist": "Johannes Tavenraat",
+  "date": "undated (19th century)",
+  "source": "Dordrechts Museum (via Wikimedia Commons)",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Johannes_Tavenraat_-_Landschap_met_zandweg_-_DM-969-357_-_Dordrechts_Museum.jpg"
+ },
+ "heath and dry sandy ground": {
+  "img": "art/heath_and_dry_sandy_ground.jpg",
+  "title": "Heide bij Laren",
+  "artist": "Anton Mauve",
+  "date": "1887",
+  "source": "Rijksmuseum",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Heide_bij_Laren_Rijksmuseum_SK-A-2430.jpeg"
+ },
+ "arable fields": {
+  "img": "art/arable_fields.jpg",
+  "title": "Scheveningse vrouwen bij het nalezen van een gerooid aardappelveld",
+  "artist": "Philip Sadée",
+  "date": "1874",
+  "source": "Rijksmuseum",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Scheveningse_vrouwen_bij_het_nalezen_van_een_gerooid_aardappelveld,_SK-A-1167.jpg"
+ },
+ "meadows and pastures": {
+  "img": "art/meadows_and_pastures.jpg",
+  "title": "Koeien in een drassig weiland",
+  "artist": "Willem Maris",
+  "date": "between 1860 and 1900",
+  "source": "Rijksmuseum",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Koeien_in_een_drassig_weiland_Rijksmuseum_SK-A-1887.jpeg"
+ },
+ "woods and hedges": {
+  "img": "art/woods_and_hedges.jpg",
+  "title": "Waldlandschaft mit Hirten und Vieh",
+  "artist": "Barend Cornelis Koekkoek",
+  "date": "1857",
+  "source": "Dorotheum (via Wikimedia Commons)",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Barend_Cornelis_Koekkoek_Waldlandschaft_mit_Hirten_und_Vieh_1857.jpg"
+ },
+ "water and river margins": {
+  "img": "art/water_and_river_margins.jpg",
+  "title": "River Landscape with Ruin",
+  "artist": "Wijnand Nuijen",
+  "date": "1835",
+  "source": "Rijksmuseum",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rivierlandschap_met_ru%C3%AFne,_SK-A-1092.jpg"
+ },
+ "peat and bog": {
+  "img": "art/peat_and_bog.jpg",
+  "title": "Het moeras",
+  "artist": "Anton Mauve",
+  "date": "ca. 1885 - ca. 1888",
+  "source": "Rijksmuseum",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Het_moeras,_SK-A-2523.jpg"
+ },
+ "coast and salt marsh": {
+  "img": "art/coast_and_salt_marsh.jpg",
+  "title": "Beach scene",
+  "artist": "Johan Hendrik Weissenbruch",
+  "date": "1887",
+  "source": "Google Art Project (via Wikimedia Commons)",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Jan_Hendrik_Weissenbruch_-_Beach_scene_-_Google_Art_Project.jpg"
+ },
+ "towns, walls and roadsides": {
+  "img": "art/towns_walls_and_roadsides.jpg",
+  "title": "The Gemeenlandshuis and the Old Church, Delft, Summer",
+  "artist": "Cornelis Springer",
+  "date": "1877",
+  "source": "Sotheby's (via Wikimedia Commons)",
+  "licence": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Cornelis_Springer,_The_Gemeenlandshuis_and_the_Old_Church,_Delft,_Summer_(1877).jpg"
+ }
+}

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The plants and fungi of the Netherlands in the Flora Batava (1800–1934) compared with today's NDFF atlas: species numbers, plates and habitats.">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <title>Flora Batava, Then and Now | Historical Citizen Botany</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav-container">
+        <header>
+            <a href="../index.html" class="logo">Historical Citizen Botany</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html#details">Details</a></li>
+                    <li><a href="../index.html#biodiversity">Results</a></li>
+                    <li><a href="../index.html#authors">Team</a></li>
+                    <li><a href="mailto:folgert.karsdorp@meertens.knaw.nl?subject=Flora Batava">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div id="hamburger-icon" onclick="this.classList.toggle('open')">
+                <div class="bar1"></div>
+                <div class="bar2"></div>
+                <div class="bar3"></div>
+                <ul class="mobile-menu">
+                    <li><a href="../index.html#details">Details</a></li>
+                    <li><a href="../index.html#biodiversity">Results</a></li>
+                    <li><a href="../index.html#authors">Team</a></li>
+                    <li><a href="mailto:folgert.karsdorp@meertens.knaw.nl?subject=Flora Batava">Contact</a></li>
+                </ul>
+            </div>
+        </header>
+    </div>
+
+    <div class="mijter tn-hero">
+        <div class="content">
+            <h1>Flora Batava, then and now</h1>
+            <h2>The plants and fungi of the Netherlands, 1800 to today</h2>
+        </div>
+    </div>
+
+<main class="tn">
+<div class="wrap">
+  <div class="intro">
+    <p class="subtitle">Results · Historical Biodiversity Patterns</p>
+    <p>The <em>Flora Batava</em> (1800–1934) illustrated and located the plants and fungi of the Netherlands,
+      and is thus a rich and useful source of information about biodiversity in the 19th century. Other historical sources
+      complement the efforts of the many people who contributed to the <em>Flora Batava</em>.</p>
+    <p>This page compares the Netherlands then and now in three ways. <strong>How the flora changed</strong> sets what the
+      historical sources named against what the modern sources list, for the country and each of its twelve provinces, and for
+      six groups: flowering plants, conifers, ferns, fungi, mosses and algae. <strong>Browse by species</strong> and
+      <strong>Browse by habitat</strong> show the plates of the <em>Flora Batava</em> themselves, one species at a time.</p>
+    <p><strong>Important note:</strong> historical and modern sources use different methods! While the <em>Flora Batava</em> represents
+      a historical practice of citizen science (see the section <a href="../index.html#results">Botany as a sociocultural phenomenon</a>), modern floras are compiled
+      through a systematic survey. A species that shows up as "modern only" is often one that 19th century contributors did not
+      record, not necessarily a newcomer. This is especially true for algae, mosses, and most fungi.</p>
+  </div>
+
+  <nav class="modes" aria-label="Parts of this page">
+    <a class="modeb" id="m-change" data-m="change" href="#change">How the flora changed</a>
+    <a class="modeb" id="m-species" data-m="species" href="#species">Browse by species</a>
+    <a class="modeb" id="m-habitat" data-m="habitat" href="#habitat">Browse by habitat</a>
+  </nav>
+
+  <div id="plates-intro" class="plates-intro" hidden>
+    <p>Each plate of the <em>Flora Batava</em> (1800–1934) records where a plant or fungus grew in the Netherlands. Below are
+      229 of the illustrated plants and 145 fungi, set beside their spread today: the dots mark where the Flora Batava found them,
+      and the squares the 5&nbsp;km blocks where the <a href="https://www.verspreidingsatlas.nl/">NDFF Verspreidingsatlas</a> has recorded them since 2000.</p>
+    <p>Each species is classified as <strong>lost</strong> (the atlas knows the species, but has no record of it since 2000 for plants,
+      or since 1990 for fungi), <strong>rare now</strong> (in at most 50 atlas blocks) or <strong>widespread now</strong> (in more than 50
+      atlas blocks). An atlas block is a 5&nbsp;×&nbsp;5&nbsp;km square of the
+      <a href="https://www.verspreidingsatlas.nl/">NDFF Verspreidingsatlas</a>: 1,828 of them hold plant records since 2000, and 1,664 hold fungus records since 2000. The plants are a
+      selection: every species with a plate on <a href="https://commons.wikimedia.org/wiki/Category:Flora_Batava,_Netherlands">Wikimedia Commons</a>
+      that is lost or rare now, plus the 80 most widespread, for contrast. The fungi are every species with a plate on
+      <a href="https://commons.wikimedia.org/wiki/Category:Flora_Batava,_Netherlands">Wikimedia Commons</a> that falls in one of these three classes.</p>
+  </div>
+
+  <div id="by-change" hidden>
+
+  <section id="numbers" aria-labelledby="h-numbers">
+    <div class="section-head">
+      <span class="eyebrow">1 · Species numbers</span>
+      <h2 id="h-numbers">Nearly everything named then is still recorded, and much more besides</h2>
+    </div>
+
+    <div class="national">
+      <div class="explain">
+        <h3>The Netherlands</h3>
+        <div class="totals" id="nl-totals"></div>
+        <p id="nl-text"></p>
+        <p><strong>National and provincial floras are not the same thing.</strong> A species counts for the
+          national flora when it was recorded anywhere in the country, and for a province's flora when it was
+          recorded in that province. A species that disappeared from Utrecht but still grows in Limburg is lost
+          for Utrecht, not for the Netherlands; a species that spread from Limburg into Utrecht is gained for
+          Utrecht, not for the Netherlands. Provincial floras therefore change much more than the national one,
+          and they can even change in the opposite direction.</p>
+        <p class="aside" id="nl-contrast"></p>
+      </div>
+      <div class="plot" role="figure" aria-labelledby="cap-nl">
+        <svg id="nl-chart" viewBox="0 0 640 210" aria-hidden="true"></svg>
+        <div class="tablewrap">
+          <table class="groups" id="nl-table" aria-label="Species per group, the Netherlands"></table>
+        </div>
+        <p class="caption" id="cap-nl"><strong>Species in the Netherlands</strong>, historical and modern sources, by group.
+          <em>Historical only</em>: named then, no modern record; <em>modern only</em>: not named by the historical sources.</p>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h3>The provinces</h3>
+      <p>Difference in the number of species in each province (modern against historical sources). Choose a group
+        and a measure; select a province in the list or on the map to see how many of its historical species remain.
+        The map shows today's twelve provinces, and the historical records are counted in these provinces too.</p>
+      <p>The map and the diagrams show flowering plants and fungi only. For conifers, ferns, mosses and algae the historical sources name
+        too few species per province (often fewer than 20) for a provincial difference to mean much; these groups
+        are in the national table only.</p>
+    </div>
+    <div class="toolbar">
+      <span class="lab" id="lab-group">Group</span>
+      <div class="switch" id="sw-group" role="group" aria-labelledby="lab-group"></div>
+      <span class="lab" id="lab-measure">Measure</span>
+      <div class="switch" id="sw-measure" role="group" aria-labelledby="lab-measure">
+        <button type="button" data-m="abs" aria-pressed="true">Species</button>
+        <button type="button" data-m="pct" aria-pressed="false">% of historical</button>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="mapbox">
+        <div class="plot"><svg id="map" aria-label="Map of the Dutch provinces coloured by the change in species number"></svg></div>
+        <div class="scale" aria-hidden="true">
+          <div class="bar" id="scale-bar"></div>
+          <div class="ends"><span id="scale-lo"></span><span>no change</span><span id="scale-hi"></span></div>
+        </div>
+      </div>
+      <aside class="side" aria-label="The provinces">
+        <h3>The provinces</h3>
+        <p class="hint">Click each province to see the proportion of species lost, kept, and gained.</p>
+        <ul class="plist" id="plist"></ul>
+        <div class="pdetail" id="side" aria-live="polite" hidden></div>
+      </aside>
+    <div class="cnote">
+      <strong style="color:var(--ink)">Read with care</strong>
+      <ul>
+        <li>Provinces with very few historical records (Flevoland, and for fungi Drenthe, Fryslân, Groningen, Limburg and
+          Zeeland) are shown in grey on the map: a difference with so few historical species means little.</li>
+        <li>Ferns include horsetails, clubmosses and quillworts (as in the Flora Batava); conifers are pines, junipers
+          and yew. Charophytes (stoneworts) are counted with the algae. Fungi are macrofungi only, without lichens.
+          Species not identified to species level are left out.</li>
+      </ul>
+    </div>
+    </div>
+  </section>
+
+  <section id="profiles" aria-labelledby="h-profiles">
+    <div class="section-head">
+      <span class="eyebrow">2 · Lost and gained</span>
+      <h2 id="h-profiles">Which species were lost and gained?</h2>
+      <p>Four short profiles for the Netherlands as a whole. Each coloured bar is compared with the species that were kept (grey).</p>
+    </div>
+    <div class="profiles" id="profile-cards"></div>
+    <p class="caption">Plants: flowering plants, conifers and ferns. Lost: named by the historical sources, without an atlas record since 2000.
+      This includes 32 plants and 12 fungi whose names may now be used differently, and 8 fungi with records since 1990. Gained: in the atlas
+      since 2000, not named by the historical sources. Woody includes most subshrubs.
+      Red List, plants: Rode Lijst 2012, including two species that disappeared before 1900 (<em>Asperula cynanchica</em> and <em>Elatine triandra</em>) and are not in the NSR list.</p>
+  </section>
+
+  <div id="tip" hidden></div>
+  </div>
+
+  <section id="hab-browse" hidden>
+    <p class="hab-intro" id="hab-intro">The habitats where the Flora Batava found these plants and fungi, each shown with a landscape
+      painting of the period. Choose a habitat to see its species.</p>
+    <div class="hab-gallery" id="hab-gallery"></div>
+    <div id="hab-wrap" hidden aria-live="polite"></div>
+  </section>
+
+  <div id="by-species">
+
+  <div class="controls" role="toolbar" aria-label="Filter the plates">
+    <div class="seg" role="group" aria-label="Plants or fungi">
+      <button class="segb" id="k-plants" data-k="plants" aria-pressed="true">Plants <span class="n" id="k-n-plants"></span></button>
+      <button class="segb" id="k-fungi" data-k="fungi" aria-pressed="false">Fungi <span class="n" id="k-n-fungi"></span></button>
+    </div>
+    <button class="chip" id="f-all" data-g="all" aria-pressed="true">All <span class="n" id="n-all"></span></button>
+    <button class="chip" id="f-lost" data-g="lost" aria-pressed="false"><span class="dot" style="background:var(--lost)"></span>Lost <span class="n" id="n-lost"></span></button>
+    <button class="chip" id="f-rare" data-g="rare" aria-pressed="false"><span class="dot" style="background:var(--rare)"></span>Rare now <span class="n" id="n-rare"></span></button>
+    <button class="chip" id="f-common" data-g="common" aria-pressed="false"><span class="dot" style="background:var(--common)"></span>Widespread now <span class="n" id="n-common"></span></button>
+    <input id="q" type="search" placeholder="Search a name or family" aria-label="Search a name or family">
+    <select id="sort" aria-label="Sort the plates">
+      <option value="blocks">Fewest atlas blocks first</option>
+      <option value="name">Name</option>
+      <option value="volume">Volume of the Flora Batava</option>
+    </select>
+  </div>
+
+  <div class="main">
+    <div class="grid" id="grid" aria-label="Plates"></div>
+    <aside class="detail" id="detail" aria-live="polite" tabindex="-1"><p class="empty">Loading the plates…</p></aside>
+  </div>
+
+  </div>
+
+  <footer>
+    <p><strong>Sources.</strong> Plates: <a href="https://commons.wikimedia.org/wiki/Category:Flora_Batava,_Netherlands">Wikimedia Commons, Category:Flora Batava, Netherlands</a>
+      (volumes 1–20; public domain; credited on Commons to Jan Kops). Records: <a href="https://doi.org/10.5334/johd.497">Flora Batava dataset</a> and, for How the flora changed, <a href="https://doi.org/10.15468/fh85v8">Floristic literature of the Netherlands</a>.
+      Today: <a href="https://www.verspreidingsatlas.nl/">NDFF Verspreidingsatlas</a>, 5&nbsp;km blocks with records since 2000.
+      Habitats: from the habitat text of the Flora Batava records, checked by hand for the plants. Paintings: public domain or CC0,
+      via <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> (each credited under its picture). For fungi: the <a href="https://www.verspreidingsatlas.nl/paddenstoelen">NDFF Verspreidingsatlas Paddenstoelen</a> (5&nbsp;km blocks with records since 2000, of 1,664 blocks with any fungus
+      record). Maps: present-day province boundaries (2026), without the large waters, from CBS and Kadaster via <a href="https://www.pdok.nl/">PDOK</a>.</p>
+    <p>Volumes 21–28 (1901–1934) are not on <a href="https://commons.wikimedia.org/wiki/Category:Flora_Batava,_Netherlands">Wikimedia Commons</a>, so most species that were first illustrated there are missing, among them
+      71 of the 89 Flora Batava plant species not recorded since 2000; of the 43 fungi not recorded since 2000, 2 have a plate here. A plate's dots show where the Flora Batava recorded the species in
+      any volume up to 20, not every place it grew; the atlas records far more systematically, so many more squares than dots is normal.</p>
+  </footer>
+</div>
+
+</main>
+
+    <div class="nav-container">
+        <header>
+            <a href="../index.html" class="logo">Historical Citizen Botany</a>
+            <nav>
+                <ul>
+                    <li><a href="../index.html#details">Details</a></li>
+                    <li><a href="../index.html#biodiversity">Results</a></li>
+                    <li><a href="../index.html#authors">Team</a></li>
+                    <li><a href="mailto:folgert.karsdorp@meertens.knaw.nl?subject=Flora Batava">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
